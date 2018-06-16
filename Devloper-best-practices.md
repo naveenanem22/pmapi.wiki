@@ -7,7 +7,7 @@ How to configure Uniform Timezone:
 There are 3 stages Timezone information might change - Middleware, Frontend and Database. As long as it is controlled at middleware layer, the frontend is free to convert and render the data according to user's locale. Since the database server has its own timezone configuration, we have to force it to ignore those details and save what the middleware sends.
 
 Config at middleware: 
-1. Since any java based application or web servers work as per JVM's timezone. Pass timezone information as the jvm arguments.
+1. Since any java based application or web servers work as per JVM's timezone. Pass timezone information as the jvm arguments : `-Duser.timezone = UTC`
 2. If using Hibernate 5.3 or higher with Spring, following parameter need to be updated in spring-bean configuration file
 `<prop key="hibernate.jdbc.time_zone">UTC</prop>`
 3. Forcing database to ignore its own configuration:

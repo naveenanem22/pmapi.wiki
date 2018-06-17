@@ -1,3 +1,3 @@
 Welcome to the pmapi wiki!
 
-The PMAPI is part of an evolving API developer portal
+The PMAPI is part of a continuous APIs development

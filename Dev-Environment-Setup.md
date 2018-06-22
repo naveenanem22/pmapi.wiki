@@ -1,8 +1,13 @@
-Middleware:
-Tomcat v8.0
-Spring MVC
-Hibernate 5.3
-Jersey
-Java 8
+# Middleware:
+* Java 8
+* Spring 4.2.1
+* Hibernate 5.3.1
+* mysql-jdbc-connector 5.1.6
+* Jersey 2.27 + Jackson 2.27
+* Jersey-Spring4 2.27
+* Tomcat 8.0.23
 
-Database: MySQL 5.6
+Note: Please refer to pom.xml file for detailed configuration.
+
+# Database server: 
+* MySQL 5.6

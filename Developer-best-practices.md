@@ -1,4 +1,4 @@
-**Timezone best practices:**
+**1. Timezone best practices:**
 In any webapplication, the timestamps and zones play an important role. Any discrepancies to fetch and save time details normally occur in terms of zones result in deep confusion to the user. This requires us to strategise the way we handle this sort of information. 
 
 It is a good practice to maintain the single timezone at application level to avoid any such issues.
@@ -14,6 +14,6 @@ Config at middleware:
 Eg: MySQL: Put the following parameters in the connection string
 `<property name="url" value="jdbc:mysql://localhost:3306/<databasename>?useLegacyDatetimeCode=false&amp;useTimezone=true&amp;serverTimezone=UTC"></property>`
 
-**Constants**
+**2. Constants**
 Use Java Enums for configuring application constants such as - error codes, error messages, user messages and validations
 Use properties file for configuring environment data

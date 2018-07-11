@@ -19,7 +19,7 @@ Use property files to configure application constant data such as - error codes,
 Use properties files also for configuring environment data
 
 **3. Validations**
-_Server Side:_ These validations are mainly to protect against attacks. For example, we can display a field(First Name) as mandatory in the form and restrict users not to submit until that is supplied with the help of javascript. But hackers may work around it and send malicious data. Server side validations defend these kind of attacks. Normally the rule is to never trust user data.
-_Client Side:_ User experience. All the validations done at frontend to enhance user experience. 
-_Business rules:_ These are a type of validations normally scattered across Frontend, Serverside and Database level.
+* _Server Side:_ These validations are mainly to protect against attacks. For example, we can display a field(First Name) as mandatory in the form and restrict users not to submit until that is supplied with the help of javascript. But hackers may work around it and send malicious data. Server side validations defend these kind of attacks. Normally the rule is to never trust user data.
+* _Client Side:_ User experience. All the validations done at frontend to enhance user experience. 
+* _Business rules:_ These are a type of validations normally scattered across Frontend, Serverside and Database level.
 Eg: Foreign Key constraints

@@ -23,3 +23,8 @@ Use properties files also for configuring environment data
 * _Client Side:_ User experience. All the validations done at frontend to enhance user experience. 
 * _Business rules:_ These are a type of validations normally scattered across Frontend, Serverside and Database level.
 Eg: Foreign Key constraints
+
+**4. Exception Handling at various levels**
+DAO Layer exceptions: Exceptions related to foreign key or primary key failures are called Persistence related exceptions. These should not be handled directly at DAO layer. A new persistence can be thrown to service layer to be handled.
+User validated exceptions: All constraint validations are caught and mapped to respective error codes according to the Constraint type. These need not be explicitly caught as they are being handled by Hibernate validators framework.
+

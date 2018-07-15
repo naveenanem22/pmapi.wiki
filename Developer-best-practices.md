@@ -25,6 +25,6 @@ Use properties files also for configuring environment data
 Eg: Foreign Key constraints
 
 **4. Exception Handling at various levels**
-DAO Layer exceptions: Violations related to foreign key or primary key failures are called Persistence related exceptions. These should not be handled directly at DAO layer. A new persistence can be thrown to service layer to be handled.
+DAO Layer exceptions: Violations related to foreign key or primary key failures are called Persistence related exceptions. These should not be handled directly at DAO layer. A new persistence exception can be thrown to service layer to be handled. The service layer then propagates the same back to Controller where it gets handled accordingly.
 User validated exceptions: All constraint validations are caught and mapped to respective error codes according to the Constraint type. These need not be explicitly caught as they are being handled by Hibernate validators framework.
 

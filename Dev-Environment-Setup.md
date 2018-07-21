@@ -6,6 +6,7 @@
 * Jersey 2.27 + Jackson 2.27
 * Jersey-Spring4 2.27
 * Tomcat 8.0.23
+* Spring JDCBTemplate
 
 Note: Please refer to pom.xml file for detailed configuration.
 

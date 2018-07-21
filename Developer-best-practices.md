@@ -19,12 +19,17 @@ Use property files to configure application constant data such as - error codes,
 Use properties files also for configuring environment data
 
 **3. Validations**
-* _Server Side:_ These validations are mainly to protect against attacks. For example, we can display a field(First Name) as mandatory in the form and restrict users not to submit until that is supplied with the help of javascript. But hackers may work around it and send malicious data. Server side validations defend these kind of attacks. Normally the rule is to never trust user data.
-* _Client Side:_ User experience. All the validations done at frontend to enhance user experience. 
-* _Business rules:_ These are a type of validations normally scattered across Frontend, Serverside and Database level.
-Eg: Foreign Key constraints
+* _Server Side:_ These validations are mainly to protect against attacks. For example, we can display a field(First Name) as mandatory in the form and restrict users not to submit until that is supplied with the help of javascript. But hackers may work around it and send malicious data. Server side validations defend these kind of attacks. Normally the rule is to never trust user data. This means that some of the validations are redundant since we may do the same validations at front-end too.
+* _Client Side:_ User experience. All the validations done at front-end to enhance user experience. These include some of the validations performed at server-side as well. This is redundant but has to provide a better and faster experience. Since if there is an issue the javascript itself will block and show the error message rather than browser waiting to see the exception.
+* _Database level:_: These are not really the validations but to employ constraints - Foreign Key and Primary Key etc - to ensure some of the basic business rule are met.
+
+**_Business rules:_** These are a type of validations normally scattered across Frontend, Serverside and Database level.
+1. Database: Foreign Key constraints
+2. Front end: Data format, Mandatory fields etc
+3. Server side: Data format, Mandatory fields, other business validations. These can be written at Controller or Service layers.
 
 **4. Exception Handling at various levels**
-DAO Layer exceptions: Violations related to foreign key or primary key failures are called Persistence related exceptions. These should not be handled directly at DAO layer. A new persistence exception can be thrown to service layer to be handled. The service layer then propagates the same back to Controller where it gets handled accordingly.
-User validated exceptions: All constraint validations are caught and mapped to respective error codes according to the Constraint type. These need not be explicitly caught as they are being handled by Hibernate validators framework.
+As a normal practice, all the checked exceptions should be caught and handled to throw customized error messages to user with the help of exception mappers.
+Note 1: We should never catch Hibernate or Spring related unchecked exceptions as they involve rollback flow and better let it managed by respective frameworks. But we can map them to custom Exception Mapper to provide meaningful error messages to the user. 
+Note 2: Here, handling is to catch in try-catch block whereas mapping is to check if the respective exception occurred and try to provide error messages to user.
 

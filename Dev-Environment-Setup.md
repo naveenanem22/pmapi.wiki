@@ -12,3 +12,7 @@ Note: Please refer to pom.xml file for detailed configuration.
 
 # Database server: 
 * MySQL 5.6
+
+Configuration:
+At MySQL server side:
+At Tomcat Server: UTC-8 is to be setup by default as VM Arguments

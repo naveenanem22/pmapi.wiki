@@ -12,6 +12,6 @@ Levels: Server side, Front End
 Description: 70 for Percentage, 7.00 for CGPA
 Levels: Server Side, Front End
 
-#Employee Previous Employment History
+# Employee Previous Employment History
 1. Each record should be uniquely identifiable with Company and Start Date.
 Note: Start Date is included as part of Primary Key since an employee can have multiple employment periods at one company

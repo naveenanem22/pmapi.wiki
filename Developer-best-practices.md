@@ -24,9 +24,9 @@ Use properties files also for configuring environment data
 * _Database level:_: These are not really the validations but to employ constraints - Foreign Key and Primary Key etc - to ensure some of the basic business rule are met.
 
 **_Business rules:_** These are a type of validations normally scattered across Frontend, Serverside and Database level.
-1. Database: Foreign Key constraints
+1. Database: Foreign Key constraints, Unique and NotNull etc.
 2. Front end: Data format, Mandatory fields etc
-3. Server side: Data format, Mandatory fields, other business validations. These can be written at Controller or Service layers.
+3. Server side: Data format, Mandatory fields validations at Controller, Business Rule validations at Service layer.
 
 **4. Exception Handling at various levels**
 As a normal practice, all the checked exceptions should be caught and handled to throw customized error messages to user with the help of exception mappers.

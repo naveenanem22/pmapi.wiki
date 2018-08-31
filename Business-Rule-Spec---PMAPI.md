@@ -1,3 +1,8 @@
+# Common
+1. If a skill-record is added to an employee, the employee will not be permitted to update the same of the skill. If he thinks that the current skill that is added is supposed to be modified to another skill - Example: Java to PHP, then he should remove Java record and add a PHP record rather than updating Java to PHP. He can only update the details of other columns of the record except the primary key column.
+Applicable to similar situations.
+
+Technical Issue: Since SkillId is used as Primary Key.
 # Employee Education:
 1. Data format: 
 Description: Self explainatory

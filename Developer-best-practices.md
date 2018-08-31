@@ -33,3 +33,7 @@ As a normal practice, all the checked exceptions should be caught and handled to
 Note 1: We should never catch Hibernate or Spring related unchecked exceptions as they involve rollback flow and better let it managed by respective frameworks. But we can map them to custom Exception Mapper to provide meaningful error messages to the user. 
 Note 2: Here, handling is to catch in try-catch block whereas mapping is to check if the respective exception occurred and try to provide error messages to user.
 
+**5. Need to update primary key**
+When there is a need to update primary key column of a row in a table,
+1. Do not permit if that is the only pk column for the table. Try to avoid this as much as possible. But can be considered upon business usecase.
+2. Permit if there are additional primary key columns for the table. This can be handled by receiving old and new values for the column in the model object.

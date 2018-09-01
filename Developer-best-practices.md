@@ -37,3 +37,6 @@ Note 2: Here, handling is to catch in try-catch block whereas mapping is to chec
 When there is a need to update primary key column of a row in a table,
 1. Do not permit if that is the only pk column for the table. Try to avoid this as much as possible. But can be considered upon business usecase.
 2. Permit if there are additional primary key columns for the table. This can be handled by receiving old and new values for the column in the model object.
+
+**6. Coding guidelines**
+1. CamelCase everywhere - Database and Middleware. Though the initially created schema did not follow the camel case, Tables created after 1st September 2018 will have the camelcase for table names and columns. Note: Columns still follow underscore for prefixing name with table shortform.

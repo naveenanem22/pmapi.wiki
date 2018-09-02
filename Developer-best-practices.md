@@ -39,4 +39,5 @@ When there is a need to update primary key column of a row in a table,
 2. Permit if there are additional primary key columns for the table. This can be handled by receiving old and new values for the column in the model object.
 
 **6. Coding guidelines**
-1. CamelCase everywhere - Database and Middleware. Though the initially created schema did not follow the camel case, Tables created after 1st September 2018 will have the camelcase for table names and columns. Note: Columns still follow underscore for prefixing name with table shortform.
+1. Database: all small
+2. Middleware: camelCase

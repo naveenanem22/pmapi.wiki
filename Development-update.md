@@ -9,4 +9,6 @@ List of APIs
 7. Recruitment and Onboarding
 8. Employee Visa - Completed
 9. Employee Skill - Completed
-10. Employee Passport - Inprogress
+10. Employee Passport - Completed
+11. Employee Address - Inprogress
+12. Corporate Address

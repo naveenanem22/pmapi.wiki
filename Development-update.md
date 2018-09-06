@@ -12,3 +12,5 @@ List of APIs
 10. Employee Passport - Completed
 11. Employee Address - Completed
 12. Corporate Address
+As on 6th September 2018:
+Employee Related modules - Employee, Personal Info, Educational Info, Perv Emp, Visa, Skill, Passport, Employee Address  are completed in their basic sense. Need to work on the validations. Stable code as on this day is on restapi branch.

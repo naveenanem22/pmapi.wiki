@@ -24,3 +24,4 @@ Specify the following datasource configuration under spring's config file:
     `</bean>  `
 
 At Tomcat Server or JVM: UTC is to be setup by default as VM Arguments
+`-Duser.timezone="UTC"`

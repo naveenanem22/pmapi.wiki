@@ -1,7 +1,7 @@
 # Phase 1:
 ## Modules:
 List of APIs
-1. Employee - Completed. But need to refactored to remove hibernate
+1. Employee - Completed.
 2. Employee Personal information - completed
 3. Employee Educational info - completed
 4. Employee prev-employment record - Completed

@@ -41,3 +41,8 @@ When there is a need to update primary key column of a row in a table,
 **6. Coding guidelines**
 1. Database: all small
 2. Middleware: camelCase
+
+**7. Configuration data**
+There will be predominantly 2 places where the application's configuration data must be maintained - Database lookup table, Property files. Following is the list of various types of configuration data and the designated storage space.
+1. Property/Field validation constants(score type, gender etc): Property files
+2. Status codes(Timesheet approval status, Project status etc): Database

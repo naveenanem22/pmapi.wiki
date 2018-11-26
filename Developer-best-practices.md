@@ -39,7 +39,7 @@ When there is a need to update primary key column of a row in a table,
 2. Permit if there are additional primary key columns for the table. This can be handled by receiving old and new values for the column in the model object.
 
 **6. Coding guidelines**
-1. Database: all small
+1. Database: all small and separations with underscore(_).
 2. Middleware: camelCase
 
 **7. Configuration data**

@@ -41,6 +41,8 @@ When there is a need to update primary key column of a row in a table,
 **6. Coding guidelines**
 1. Database: all small and separations with underscore(_).
 2. Middleware: camelCase
+3. Java Package naming: Use the plural for packages with homogeneous contents and the singular for packages with heterogeneous contents.
+Eg: A package named com.myproject.task does not mean that each contained class is an instance of a task. There might be a TaskHandler, a TaskFactory, etc. A package named com.myproject.tasks, however, would contain different types that are all tasks: TakeOutGarbageTask, DoTheDishesTask, etc.
 
 **7. Configuration data**
 There will be predominantly 2 places where the application's configuration data must be maintained - Database lookup table, Property files. Following is the list of various types of configuration data and the designated storage space.

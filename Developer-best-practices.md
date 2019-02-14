@@ -49,3 +49,10 @@ There will be predominantly 2 places where the application's configuration data 
 1. Property/Field validation constants(score type, gender etc): These belong to of type -Never changing. Hence can be saved in Middleware code or Property files.
 2. Status codes(Timesheet approval status, Project status etc): This data along with other such data which normally change based on functionality should go to Database.
 REFERENCE: https://weblogs.sqlteam.com/jeffs/2006/02/10/9002/
+
+**8. File Uploads**
+There are two ways to do handle file-uploads to the system
+1. File-System on the Server: This less secure, ACID-lack solution and faster and efficient solution. 
+2. Database:This is ACIDic, secure and little slow-performance option.
+REFERENCE: https://dzone.com/articles/which-is-better-saving-files-in-database-or-in-fil
+

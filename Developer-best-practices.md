@@ -56,3 +56,10 @@ There are two ways to do handle file-uploads to the system
 2. Database:This is ACIDic, secure and little slow-performance option.
 REFERENCE: https://dzone.com/articles/which-is-better-saving-files-in-database-or-in-fil
 
+**9. Coding Guidelines:
+Return Positive and Throw Negative: There are normally two outcome of a method execution - Positive and Negative.
+Positive means that the method executed in the expected manner without any side effects. Whereas Negative indicates there is something unwanted. Convention is to return any positive outcome such as - list of records, boolean-true or String etc - which can be used in the calling function. When the method execution fails, throw an exception(runtime) instead of returning false hence the exception gets caught in the exception mappers and corresponding response will be returned to the API consumer with relevant error-code.
+The exception can be thrown not just for unexpected system failure but also scenarios like - No records found, Record cannot be updated etc.
+
+
+

@@ -31,7 +31,7 @@ Use properties files also for configuring environment data
 **4. Exception Handling at various levels**
 As a normal practice, all the checked exceptions should be caught and handled to throw customized error messages to user with the help of exception mappers.
 Note 1: We should never catch Hibernate or Spring related unchecked exceptions as they involve rollback flow and better let it managed by respective frameworks. But we can map them to custom Exception Mapper to provide meaningful error messages to the user. 
-Note 2: Here, handling is to catch in try-catch block whereas mapping is to check if the respective exception occurred and try to provide error messages to user.
+Note 2: Here, handling-checked exceptions  is to catch in try-catch block whereas mapping is to check if the respective exception occurred and try to provide error messages to user.
 
 **5. Need to update primary key**
 When there is a need to update primary key column of a row in a table,

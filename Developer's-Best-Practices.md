@@ -67,5 +67,18 @@ Note: The catch sometimes is that developers may get confused with the tables su
 * The 'id' column in the 'employee' table is id of the table but does not carry any functional/business significance as in EmployeeID given to Employee by the Organization.
 * Same is the case where 'id' column of the 'user' table is the id of the table and should not get confused with UserID that we used to authenticate
 
+**11. Practices for DAO/Controller/Service:**
+* Services: Write the business logic. Process the data from Controller and pass it to DAO. Process data from DAO and pass it to Controller.
+* DAO: The whole SQL code to persist and fetch data.
+* Controller: Route request to appropriate Service method.
+
+Practices for Configuration data:
+* What configuration-data for which client need to send - Ids than the names?
+_Status codes _: Usecase is to close a ticket. For that, Client need to send the TicketId and Status. As Status Codes are normally kind of configuration data and client have them in the form of MasterData. Hence, sending code rather than name is appropirate. Rest of the cases, we need to send the name where the master-data is not maintained at Client or Middleware.
+_Role codes_
+* What configuration-data for which client need to send - names not Ids?
+_Department list_: 
+_Locations_
+
 
 

@@ -72,9 +72,9 @@ Note: The catch sometimes is that developers may get confused with the tables su
 * DAO: The whole SQL code to persist and fetch data.
 * Controller: Route request to appropriate Service method.
 
-Practices for Configuration data:
+**Practices for Configuration data:**
 * What configuration-data for which client need to send - Ids than the names?
-_Status codes _: Usecase is to close a ticket. For that, Client need to send the TicketId and Status. As Status Codes are normally kind of configuration data and client have them in the form of MasterData. Hence, sending code rather than name is appropirate. Rest of the cases, we need to send the name where the master-data is not maintained at Client or Middleware.
+_Status codes_: Usecase is to close a ticket. For that, Client need to send the TicketId and Status. As Status Codes are normally kind of configuration data and client have them in the form of MasterData. Hence, sending code rather than name is appropirate. Rest of the cases, we need to send the name where the master-data is not maintained at Client or Middleware.
 _Role codes_
 * What configuration-data for which client need to send - names not Ids?
 _Department list_: 

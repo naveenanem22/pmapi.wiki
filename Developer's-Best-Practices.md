@@ -61,7 +61,7 @@ Return Positive and Throw Negative: There are normally two outcome of a method e
 Positive means that the method executed in the expected manner without any side effects. Whereas Negative indicates there is something unwanted. Convention is to return any positive outcome such as - list of records, boolean-true or String etc - which can be used in the calling function. When the method execution fails, throw an exception(runtime) instead of returning false hence the exception gets caught in the exception mappers and corresponding response will be returned to the API consumer with relevant error-code.
 The exception can be thrown not just for unexpected system failure but also scenarios like - No records found, Record cannot be updated etc.
 
-**10. Database - id column for each Table:
+**10. Database - id column for each Table**
 The process of table design mandates to have id column for each table and it will be referred to access a record as that will be the primary key.
 Note: The catch sometimes is that developers may get confused with the tables such as 'employee' and 'user' etc where 'id' does not mean EmployeeID.
 The 'id' column in the 'employee' table is id of the table but does not carry any functional/business significance as in EmployeeID given to Employee by the Organization.

@@ -64,8 +64,8 @@ The exception can be thrown not just for unexpected system failure but also scen
 **10. Database - id column for each Table**
 The process of table design mandates to have id column for each table and it will be referred to access a record as that will be the primary key.
 Note: The catch sometimes is that developers may get confused with the tables such as 'employee' and 'user' etc where 'id' does not mean EmployeeID.
-The 'id' column in the 'employee' table is id of the table but does not carry any functional/business significance as in EmployeeID given to Employee by the Organization.
-Same is the case where 'id' column of the 'user' table is the id of the table and should not get confused with UserID that we used to authenticate
+* The 'id' column in the 'employee' table is id of the table but does not carry any functional/business significance as in EmployeeID given to Employee by the Organization.
+* Same is the case where 'id' column of the 'user' table is the id of the table and should not get confused with UserID that we used to authenticate
 
 
 
